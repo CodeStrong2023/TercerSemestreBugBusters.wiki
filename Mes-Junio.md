@@ -2,7 +2,8 @@
 * Clase 8: JavaBeans, Excepciones, finally y catch
 * Clase 9: Proyecto Calculadora UTN con Intellij
 * Clase 10: Proyecto Listar Personas, Incorporamos lambda y el método por referencia
-* Clase 11: MySQL, Querys, Sincronizamos con Maven y agregamos la dependencia, Clase Conexion
+* Clase 11: Proyecto estudiantes; MySQL, Querys, Sincronizamos con Maven y agregamos la dependencia, Clase Conexion
+* Clase 12: Proyecto estudiante (clases y métodos)
 
 #  **JavaScript**
 * Clase 8: Static
